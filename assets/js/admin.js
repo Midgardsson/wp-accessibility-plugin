@@ -1,0 +1,1 @@
+!function(i){"use strict";i(document).ready(function(){function t(){var t=i("#widget_position").val();i(".midgacto-position-field").removeClass("active"),i(".midgacto-position-field").each(function(){-1!==i(this).data("positions").split(",").indexOf(t)&&i(this).addClass("active")})}i(".midgacto-color-picker").wpColorPicker(),t(),i("#widget_position").on("change",t)})}(jQuery);
